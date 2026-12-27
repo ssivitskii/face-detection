@@ -1,0 +1,15 @@
+[project]
+name = "face-detection"
+version = "0.1.0"
+description = "Поиск лиц на фото, видео и с веб-камеры: OpenCV и нейросеть YuNet"
+requires-python = ">=3.11"
+dependencies = ["opencv-python>=5.1"]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
